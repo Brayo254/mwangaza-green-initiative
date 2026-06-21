@@ -140,7 +140,7 @@ export default function Footer() {
               &copy; {new Date().getFullYear()} Mwangaza Green Initiative. All rights reserved.
             </p>
             <p className="font-sans text-gray-400 text-sm">
-              Made with love by{" "}
+              Made with ❤️ by
               <a
                 href="https://wa.me/254719316562"
                 target="_blank"
